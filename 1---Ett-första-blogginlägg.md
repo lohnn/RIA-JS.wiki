@@ -16,3 +16,6 @@ Förväntningarna jag har på kursen är att jag ska lära mig mer om JS, också
 ## Min JavaScript idag
 Idag försöker jag hålla mig borta från att göra lite mer avancerade saker med JS, enkla saker har jag inget emot, men så fort det börjar närma sig en RIA i JS, så försöker jag slippa. ;)
 Reisigs lektion gick ganska bra, det var några tester jag inte klarade av att lösa, men detta ska förhoppningsvis inte förstöra för mig. Jag lärde mig lite av att genomföra den iallafall.
+
+## Dessutom
+...så är PHP riktigt töntigt.
