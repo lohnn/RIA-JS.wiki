@@ -2,3 +2,4 @@ Välkommen till min RIA-JS wiki!
 Jag kommer använda den här som en blogg, allt för att underlätta för sig själv :smile:
 
 1. [Första bloginlägget](https://github.com/lohnn/RIA-JS/wiki/1---Ett-f%C3%B6rsta-blogginl%C3%A4gg)
+2. [Hello World](https://github.com/lohnn/RIA-JS/wiki/Steg-1---Hello-World!)
