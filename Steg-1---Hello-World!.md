@@ -9,3 +9,9 @@ Alla andra tillägg som skulle göras gick mer eller mindre smärtfritt. Jag st�
 Jest har jag dock ännu inte riktigt helt kläm på, men jag går ju faktiskt mjukvarutestningskursen, så jag borde kunna klura ut hur jag ska använda den på bästa sätt.
 
 http://lohnn.github.io/RIA-JS/dist/
+
+
+
+###Kommentarer
+
+**David:** Om nu Docco inte strulade, var fasen har du lagt den genererade dokumentationen? :)
