@@ -1,5 +1,5 @@
 ## Yes!
-Nu är jag igång, motorn rullar och allt har börjat röra sig!
+Nu är jag igång, motorn brummar och allt har börjat röra sig!
 
 Tänkte att det kanske är lika bra att skriva lite undan för undan så att jag slipper komma ihåg allt jag gör i efterhand! :D
 
