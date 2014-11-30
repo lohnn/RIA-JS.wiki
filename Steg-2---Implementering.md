@@ -7,3 +7,8 @@ Tänkte att det kanske är lika bra att skriva lite undan för undan så att jag
 Jag har börjat modellera hur själva appen ska se ut när den väl kommer igång. Så jag har med andra ord suttit med HTML och CSS (eller ja, egentligen less, men w/e). Nu börjar jag känna mig nöjd med ungefär hur appen ska se ut, så nästa steg är att göra sidan i React!
 
 Oooh, och förresten! Den nya koden ligger på branchen [CashRegister](https://github.com/lohnn/RIA-JS/tree/CashRegister).
+
+### Hmm, se där! Redan kommit en bit på nästa steg, datum samma som ovan, bara lite senare på kvällen ;)
+Nuså har jag layoutat allt i React och håller på att skapa funktionaliteten för det. Tror jag fått någorlunda kläm på hur jag ska implementera allt dynamiskt, och har redan kommit en bra bit på vägen! Kvittot är, såvitt jag kan räkna ut, dynamisk nu. (Ja, förutom att jag bara läser den ur en statisk variabel än så länge då ;))
+
+Nä nu är det nog dags för sängen! Lohnn out!
