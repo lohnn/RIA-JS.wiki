@@ -17,3 +17,5 @@ http://lohnn.github.io/RIA-JS/dist/
 **David:** Om nu Docco inte strulade, var fasen har du lagt den genererade dokumentationen? :)
 
 **Johannes:** Måste säga att det var en väldigt bra fråga, missade att den inte hade lagts till när jag körde mina Git-kommandon i terminalen... Meeen, som man brukar säga, bättre sent än aldrig, right? Nu finns de i allafall. De går att hitta [här](http://lohnn.github.io/RIA-JS/docs/). Sen har jag ju förstås inte börjat dokumentera något än, men men. Den finns i åt minstone! :)
+
+**Johannes:** Förresten, ett till tillägg! Tänkte att jag ska försöka dokumentera allt jag gör här. När jag lade till watch-funktionaliteten på Gulp så slutade den titta så fort det dök upp ett fel. För att motverka det installerade jag plumber som jag klämmer fast på de kommandon som bråkar. :)
