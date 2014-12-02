@@ -12,3 +12,6 @@ Oooh, och förresten! Den nya koden ligger på branchen [CashRegister](https://g
 Nuså har jag layoutat allt i React och håller på att skapa funktionaliteten för det. Tror jag fått någorlunda kläm på hur jag ska implementera allt dynamiskt, och har redan kommit en bra bit på vägen! Kvittot är, såvitt jag kan räkna ut, dynamisk nu. (Ja, förutom att jag bara läser den ur en statisk variabel än så länge då ;))
 
 Nä nu är det nog dags för sängen! Lohnn out!
+
+### Datum är nu 02/12 -14 och klockan är 09.55
+och jag har precis gjort listan på produkter till att läsa från objekt. Jag har dessutom mergat in i gh-pages, så vill man se hur appen ser ut just nu så går det att kolla där! :D
