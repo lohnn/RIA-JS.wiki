@@ -63,7 +63,9 @@ gulp.task('default', ['browserify', 'copyindex', 'sass']);
 Podcat är en app för att skapa spellistor av podcasts eller med hjälp av sökfunktionen hitta färdiga podcast-flöden med färdiga flöden med (oftast är det episoder av) podcasts. som man kan prenumerera på och lyssna på. Man kan även lägga in egna flöden i RSS-format in i spelaren om man har en lista som inte redan finns med i hans register. Den har även en flik som heter playlist, som mer fungerar som en uppspelningskö där man kan lägga olika episoder från olika flöden och skapa en egen kö av vad man vill lyssna på.
 
 ### Hur har Christian skapat sin app?
-Något som jag själv inte använde till mitt projekt, men som Christian antagligen fick ganska stor nytta av var ett bibliotek som heter React router. Ett bibliotek som jag nu något i efterhand känner skulle underlätta lite om jag använde det i mitt eget projekt. Detta bibliotek används för att underlätta sidhantering genom att koppla en URL med en React-klass.
+En stor skillnad vi har på våra projekt är att han använder sig av väldigt många, något mindre, kodfiler och klasser. Något som är god praxis, och något som jag i den här kursen hade lite svårt att göra själv, och något som jag bör träna på gällande JavaScript, som inte är mitt modersmål inom programmering. 
+
+Något annat som jag själv inte använde till mitt projekt, men som Christian antagligen fick ganska stor nytta av var ett bibliotek som heter React router. Ett bibliotek som jag nu något i efterhand känner skulle underlätta lite om jag använde det i mitt eget projekt. Detta bibliotek används för att underlätta sidhantering genom att koppla en URL med en React-klass.
 Kodurklipp ur Christians kod för att sätta dessa värden blir något i stil med:
 
 ```
