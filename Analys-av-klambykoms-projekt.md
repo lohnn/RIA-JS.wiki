@@ -36,5 +36,11 @@ var LoadMore = React.createClass({
 });
 ```
 I dessa två kodutdrag kan man se att man lätt kan skriva dynamiska värden genom att kapsla in det önskade dynamiska värdet i "{}" och däri mata in en JavaScript-variabel som berättar innehållet i texten.
-* Firebase - Det är en tjänst och ett bibliotek som tillåter dig att spara JSON-formaterad data på deras internet-baserade servrar.
+* Firebase - Det är en tjänst och ett bibliotek som tillåter dig att spara JSON-formaterad data på deras internet-baserade servrar. Deras event-baserade datahanteringssystem gör det väldigt lätt att implementera flödet till och från deras servrar. Det behöver alltså inte vara mycket svårare än:
+```
+// Get episodes from firebase
+    this.itemsRef = new Firebase(
+        'https://blinding-torch-6567.firebaseio.com/podcasts/' + this.getParams().id + '/items');
+    this.itemsRef.orderByPriority().on('child_added', this.onItemAdded);
+```
 * Samt gulp
