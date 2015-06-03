@@ -4,7 +4,7 @@ Där jag gjorde en kassaapparat gjorde Christian i stället en podcast-spelare s
 ### Kursen hade som kurskrav att man använde sig av några bibliotek nämligen:
 * React - Det är ett bibliotek gjort av Facebook som ett hjälpmedel att enkelt skapa dynamiska hemsidor med hjälp av JavaScript. Sättet de använder sig av kallas virtual DOM, det låter dig skapa komponenter som lätt går att återanvända. Och då menar jag väldigt lätt. För att underlätta arbetet för programmerarna som använder sig av deras bibliotek har de utvecklat ett sätt att mer eller mindre koda HTML-kod som skall ritas ut på skärmen rätt uppochner i JavaScript-filen. Detta kallar de för [JSX](https://facebook.github.io/react/docs/jsx-in-depth.html).
 I React skapar man React-klasser som sedan kan användas i JSX som om de vore HTML-taggar. Kort exempel kan likna det här:
-
+ Fortsätter indenteringen här?
 ```
 var Feed = React.createClass({
   render: function () {
