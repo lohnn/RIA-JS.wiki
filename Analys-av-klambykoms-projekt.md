@@ -45,7 +45,7 @@ this.itemsRef.orderByPriority().on('child_added', this.onItemAdded);
 
 * Samt gulp - Gulp är ett system som hjälper till med alla dessa mer eller mindre triviala men ändå så väldigt upprepande uppgifter. Ett utmärkt exempel är till exempel om man, som i Christians fall använder sig av SASS, så måste man "kompilera" detta till vanlig CSS. Detta görs egentligen lätt med ett kommando, men det måste kommas ihåg att göra varje gång. När man samtidigt lägger till uppgiften att "browserify":a koden, som innebär att du lägger ihop alla filerna till en stor JavaScript-fil som räknar ut alla beroenden och löser ut allt detta åt en, så blir det plötsligt två kommandon som måste köras varje gång du har ny kod som ska testas.
 Därför sätter du ihop detta i en gulp-fil med olika sådana här uppgifter, kopplar dessa samman och behöver enbart köra en uppgift och den sköter resten. Ett urklipp ur Christoffers gulp-fil ser ut som följer:
-```
+ ```
 gulp.task('browserify', function () {
   return gulp.src(paths.main)
     .pipe(browserify({ transform: 'reactify', debug: true }))
@@ -54,7 +54,7 @@ gulp.task('browserify', function () {
 });
 gulp.task('default', ['browserify', 'copyindex', 'sass']);
 ```
-Att tillägga är dessutom att det är möjligt att göra dessa uppgifter mer eller mindre helt automatiserade genom att skapa en lyssnare. Detta är något jag gjorde i min uppgift. Detta innebär att jag enbart behövde köra min gulp-task en gång vid start av varje kodsession och sedan kände den av när jag sparade mina filer och körde då de uppgifter som var kopplade till den typen av fil. Samt att jag dessutom fick den att ladda om min webbläsare åt mig automatiskt efter detta.
+ Att tillägga är dessutom att det är möjligt att göra dessa uppgifter mer eller mindre helt automatiserade genom att skapa en lyssnare. Detta är något jag gjorde i min uppgift. Detta innebär att jag enbart behövde köra min gulp-task en gång vid start av varje kodsession och sedan kände den av när jag sparade mina filer och körde då de uppgifter som var kopplade till den typen av fil. Samt att jag dessutom fick den att ladda om min webbläsare åt mig automatiskt efter detta.
 
 ### Om Podcat
 Podcat är en app för att skapa spellistor av podcasts eller med hjälp av sökfunktionen hitta färdiga podcast-flöden med färdiga flöden med (oftast är det episoder av) podcasts. som man kan prenumerera på och lyssna på. Man kan även lägga in egna flöden i RSS-format in i spelaren om man har en lista som inte redan finns med i hans register. Den har även en flik som heter playlist, som mer fungerar som en uppspelningskö där man kan lägga olika episoder från olika flöden och skapa en egen kö av vad man vill lyssna på.
