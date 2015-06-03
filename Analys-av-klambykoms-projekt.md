@@ -1,6 +1,6 @@
-## Om projektet
+## Kort sammanfattning om projektet
 Christian Nilsson har, likt mig, gått RIA-JS-kursen och därmed också gjort en RIA-app i JavaScript.
-Där jag gjorde en kassaapparat gjorde däremot Christian en podcast-spelare. En riktigt snygg, stilren och modern app om jag får säga det själv.
+Där jag gjorde en kassaapparat gjorde däremot Christian en podcast-spelare som han kallar Podcat. En riktigt snygg, stilren och modern app om jag får säga det själv.
 ### Kursen hade som kurskrav att man använde sig av några bibliotek nämligen:
 * React - Det är ett bibliotek gjort av Facebook som ett hjälpmedel att enkelt skapa dynamiska hemsidor med hjälp av JavaScript. Sättet de använder sig av kallas virtual DOM, det låter dig skapa komponenter som lätt går att återanvända. Och då menar jag väldigt lätt. För att underlätta arbetet för programmerarna som använder sig av deras bibliotek har de har utvecklat ett sätt att mer eller mindre koda HTML-kod som skall ritas ut på skärmen rätt uppochner i JavaScript-filen. Detta kallar de för [JSX](https://facebook.github.io/react/docs/jsx-in-depth.html).
 I React skapar man React-klasser som sedan kan användas i JSX som om de vore HTML-taggar. Kort exempel kan likna det här:
@@ -55,3 +55,5 @@ gulp.task('browserify', function () {
 gulp.task('default', ['browserify', 'copyindex', 'sass']);
 ```
 Att tillägga är dessutom att det är möjligt att göra dessa uppgifter mer eller mindre helt automatiserade genom att skapa en lyssnare. Detta är något jag gjorde i min uppgift. Detta innebär att jag enbart behövde köra min gulp-task en gång vid start av varje kodsession och sedan kände den av när jag sparade mina filer och körde då de uppgifter som var kopplade till den typen av fil. Samt att jag dessutom fick den att ladda om min webbläsare åt mig automatiskt efter detta.
+
+### Om Podcat
