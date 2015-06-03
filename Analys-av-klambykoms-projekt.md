@@ -2,7 +2,8 @@
 Jag har gått en RIA-JS-kurs där jag gjorde en kassaapparat.
 Även Christian Nilsson har gått denna och därmed också gjort en RIA-app i JavaScript. Han har lyckats göra en riktigt stilren, modern och snygg podcast-spelare som han kallar Podcat. Vi ska titta närmare på hur appen fungerar och hur han kodat den.
 
-### Kursen hade som kurskrav att man använde sig av några bibliotek nämligen:
+### Kursen hade som kurskrav att man använde sig av några bibliotek, nämligen:
+
 * React - Det är ett bibliotek gjort av Facebook som ett hjälpmedel att enkelt skapa dynamiska hemsidor med hjälp av JavaScript. Sättet de använder sig av kallas virtual DOM, det låter dig skapa komponenter som lätt går att återanvända. Och då menar jag väldigt lätt. För att underlätta arbetet för programmerarna som använder sig av deras bibliotek har de utvecklat ett sätt att mer eller mindre koda HTML-kod som skall ritas ut på skärmen rätt uppochner i JavaScript-filen. Detta kallar de för [JSX](https://facebook.github.io/react/docs/jsx-in-depth.html).
 I React skapar man React-klasser som sedan kan användas i JSX som om de vore HTML-taggar. Kort exempel kan likna det här:
  ```
@@ -60,3 +61,5 @@ gulp.task('default', ['browserify', 'copyindex', 'sass']);
 
 ### Om Podcat
 Podcat är en app för att skapa spellistor av podcasts eller med hjälp av sökfunktionen hitta färdiga podcast-flöden med färdiga flöden med (oftast är det episoder av) podcasts. som man kan prenumerera på och lyssna på. Man kan även lägga in egna flöden i RSS-format in i spelaren om man har en lista som inte redan finns med i hans register. Den har även en flik som heter playlist, som mer fungerar som en uppspelningskö där man kan lägga olika episoder från olika flöden och skapa en egen kö av vad man vill lyssna på.
+
+### Hur har Christian skapat sin app?
