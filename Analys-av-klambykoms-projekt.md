@@ -7,7 +7,8 @@ I React skapar man React-klasser som sedan kan användas i JSX som om de vore HT
 
 ```
 var Feed = React.createClass({
-return (
+  render: function () {
+    return (
         <div id="feed">
           <h1>Feed</h1>
           <div>{episodes}</div>
@@ -34,5 +35,6 @@ var LoadMore = React.createClass({
   }
 });
 ```
+I dessa två kodutdrag kan man se att man lätt kan skriva dynamiska värden genom att kapsla in det önskade dynamiska värdet i "{}" och däri mata in en JavaScript-variabel som berättar innehållet i texten.
 * Firebase
 * Samt gulp
