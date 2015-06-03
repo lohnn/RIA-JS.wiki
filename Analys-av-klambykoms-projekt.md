@@ -4,9 +4,7 @@ Där jag gjorde en kassaapparat gjorde Christian i stället en podcast-spelare s
 ### Kursen hade som kurskrav att man använde sig av några bibliotek nämligen:
 * React - Det är ett bibliotek gjort av Facebook som ett hjälpmedel att enkelt skapa dynamiska hemsidor med hjälp av JavaScript. Sättet de använder sig av kallas virtual DOM, det låter dig skapa komponenter som lätt går att återanvända. Och då menar jag väldigt lätt. För att underlätta arbetet för programmerarna som använder sig av deras bibliotek har de utvecklat ett sätt att mer eller mindre koda HTML-kod som skall ritas ut på skärmen rätt uppochner i JavaScript-filen. Detta kallar de för [JSX](https://facebook.github.io/react/docs/jsx-in-depth.html).
 I React skapar man React-klasser som sedan kan användas i JSX som om de vore HTML-taggar. Kort exempel kan likna det här:
-
- Fortsätter indenteringen här?
-```
+ ```
 var Feed = React.createClass({
   render: function () {
     return (
@@ -22,8 +20,8 @@ var Feed = React.createClass({
   }
 });
 ```
-Om man tittar i koden ser du en tagg som heter \<LoadMore\>, detta är en tagg han definierat. Så för att göra ett urskuret utdrag ur LoadMore-klassen ser den mer eller mindre ut såhär:
-```
+ Om man tittar i koden ser du en tagg som heter \<LoadMore\>, detta är en tagg han definierat. Så för att göra ett urskuret utdrag ur LoadMore-klassen ser den mer eller mindre ut såhär:
+ ```
 var LoadMore = React.createClass({
   render: function () {
     if (this.state.page * this.props.perPage < this.props.total) {
@@ -36,14 +34,15 @@ var LoadMore = React.createClass({
   }
 });
 ```
-I dessa två kodutdrag kan man se att man lätt kan skriva dynamiska värden genom att kapsla in det önskade dynamiska värdet i "{}" och däri mata in en JavaScript-variabel som berättar innehållet i texten.
+ I dessa två kodutdrag kan man se att man lätt kan skriva dynamiska värden genom att kapsla in det önskade dynamiska värdet i "{}" och däri mata in en JavaScript-variabel som berättar innehållet i texten.
 * Firebase - Det är en tjänst och ett bibliotek som tillåter dig att spara JSON-formaterad data på deras internet-baserade servrar. Deras event-baserade datahanteringssystem gör det väldigt lätt att implementera flödet till och från deras servrar. Det behöver alltså inte vara mycket svårare än:
-```
+ ```
 // Get episodes from firebase
 this.itemsRef = new Firebase('https://accontName.firebaseio.com/podcasts/' + this.getParams().id + '/items');
 this.itemsRef.orderByPriority().on('child_added', this.onItemAdded);
 ```
-Här skapar den ett nytt Firebase-objekt kopplat till JSON-objektets underobjekt podcasts och plockar där dess underobjekt vid namnet av ett unikt id. Därefter kopplas eventet 'clild-added' som innebär att om det läggs till en podcast i servern kommer alla klienter som är uppkopplade få ett "meddelande" och eventet körs. I det här fallet är det metoden onItemAdded som är metoden som skall köras. Värt att nämna är att även vid kodstart körs eventet, vilket innebär att man inte behöver duplicera koden bara för att man ska få alla podcasts vid programstart OCH vid uppdatering.
+ Här skapar den ett nytt Firebase-objekt kopplat till JSON-objektets underobjekt podcasts och plockar där dess underobjekt vid namnet av ett unikt id. Därefter kopplas eventet 'clild-added' som innebär att om det läggs till en podcast i servern kommer alla klienter som är uppkopplade få ett "meddelande" och eventet körs. I det här fallet är det metoden onItemAdded som är metoden som skall köras. Värt att nämna är att även vid kodstart körs eventet, vilket innebär att man inte behöver duplicera koden bara för att man ska få alla podcasts vid programstart OCH vid uppdatering.
+
 * Samt gulp - Gulp är ett system som hjälper till med alla dessa mer eller mindre triviala men ändå så väldigt upprepande uppgifter. Ett utmärkt exempel är till exempel om man, som i Christians fall använder sig av SASS, så måste man "kompilera" detta till vanlig CSS. Detta görs egentligen lätt med ett kommando, men det måste kommas ihåg att göra varje gång. När man samtidigt lägger till uppgiften att "browserify":a koden, som innebär att du lägger ihop alla filerna till en stor JavaScript-fil som räknar ut alla beroenden och löser ut allt detta åt en, så blir det plötsligt två kommandon som måste köras varje gång du har ny kod som ska testas.
 Därför sätter du ihop detta i en gulp-fil med olika sådana här uppgifter, kopplar dessa samman och behöver enbart köra en uppgift och den sköter resten. Ett urklipp ur Christoffers gulp-fil ser ut som följer:
 ```
