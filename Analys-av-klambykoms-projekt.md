@@ -20,5 +20,19 @@ return (
   }
 });
 ```
+Om man tittar i koden ser du en tagg som heter <LoadMore>, detta är en tagg han definierat. Så för att göra ett urskuret utdrag ur LoadMore-klassen ser den mer eller mindre ut såhär:
+```
+var LoadMore = React.createClass({
+  render: function () {
+    if (this.state.page * this.props.perPage < this.props.total) {
+      return (
+          <a href="#" className="show-more" onClick={this.handleClick}>{this.props.children}</a>
+          );
+    }
+
+    return <span></span>;
+  }
+});
+```
 * Firebase
 * Samt gulp
