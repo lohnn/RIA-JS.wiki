@@ -1,0 +1,1 @@
+Christian Nilsson har, likt mig, gått RIA-JS-kursen och därmed också gjort en RIA-app i JavaScript.
