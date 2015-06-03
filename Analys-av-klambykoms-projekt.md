@@ -85,3 +85,13 @@ En tredje, relativt stor skillnad vi hade på våra projekt var användandet av 
 Man kan se en graf på ungefär hur det fungerar här:
 
 ![Flux-diagram](https://facebook.github.io/flux/img/flux-simple-f8-diagram-explained-1300w.png)
+
+Christian använde sig av Reflux i de flesta events när användaren interagerar med appen. Ett exempel podcast-spelaren där han skapar aktionerna:
+```
+var actions = Reflux.createActions([
+  'play',
+  'pause',
+  'toggle',
+  'reload'
+]);
+```
