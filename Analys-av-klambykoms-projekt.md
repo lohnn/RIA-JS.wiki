@@ -80,4 +80,8 @@ Kodurklipp ur Christians kod för att sätta dessa värden blir något i stil me
 
 JavaScript-variablerna som finns inlagda i handler är sidan som skall renderas, och där det står path så skickas även ett id med som React-klassen kan använda, i det här fallet för att veta vilket podcast-flöde som ska visas när sidan dyker upp. Exempel på hur det fungerar är om URL:en pekar in på "mappen" '/feed' så renderas React-klassen Feed, som innehåller en lista med alla avsnitt av alla dina prenumererade feeds sorterade i datumordning.
 
-En tredje, relativt stor skillnad vi hade på våra projekt var användandet av biblioteket Reflux
+En tredje, relativt stor skillnad vi hade på våra projekt var användandet av biblioteket Reflux. Reflux hjälper dig med kommunikationen mellan vyn och resten av programmet. Utgår man från ett vanligt MVC-projekt så blir det lätt många beroenden mellan olika vyer och modeller och det är bland annat lätt att råka ut för oändliga loop-beroenden som är svåra att spåra. Istället så låter Reflux aktioner gå via en så kallad dispatcher, som ser till att skicka rätt aktion vidare till rätt store. En stores roll kan liknas lite vid rollen modell har i MVC, men de har koll på tillståndet på flera objekt. Efter att storen har gjort sina uppgifter, till exempel beräkningar, så uppdateras vyn.
+
+Man kan se en graf på ungefär hur det fungerar här:
+
+![Flux-diagram](https://facebook.github.io/flux/img/flux-simple-f8-diagram-explained-1300w.png)
