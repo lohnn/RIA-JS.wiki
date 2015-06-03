@@ -4,8 +4,8 @@ Jag har gått en RIA-JS-kurs där jag gjorde en kassaapparat.
 
 ### Kursen hade som kurskrav att man använde sig av några bibliotek, nämligen:
 
-* React - Det är ett bibliotek gjort av Facebook som ett hjälpmedel att enkelt skapa dynamiska hemsidor med hjälp av JavaScript. Sättet de använder sig av kallas virtual DOM, det låter dig skapa komponenter som lätt går att återanvända. Och då menar jag väldigt lätt. För att underlätta arbetet för programmerarna som använder sig av deras bibliotek har de utvecklat ett sätt att mer eller mindre koda HTML-kod som skall ritas ut på skärmen rätt uppochner i JavaScript-filen. Detta kallar de för [JSX](https://facebook.github.io/react/docs/jsx-in-depth.html).
-I React skapar man React-klasser som sedan kan användas i JSX som om de vore HTML-taggar. Kort exempel kan likna det här:
+* React - Det är ett bibliotek gjort av Facebook som ett hjälpmedel att enkelt skapa dynamiska hemsidor med hjälp av JavaScript. Sättet de använder sig av kallar de för virtual DOM, det låter dig skapa komponenter med innehåll som lätt går att uppdatera. För att underlätta arbetet för programmerarna som använder sig av deras bibliotek har de utvecklat ett sätt att mer eller mindre koda HTML-kod som skall ritas ut på skärmen rätt uppochner i JavaScript-filen. Detta kallar de för [JSX](https://facebook.github.io/react/docs/jsx-in-depth.html).
+I React skapar man React-klasser som sedan kan användas i JSX som om de vore HTML-taggar för att på ett enkelt sätt återanvända dina klasser på flera ställen. Kort exempel kan likna det här:
  ```
 var Feed = React.createClass({
   render: function () {
@@ -65,7 +65,7 @@ Podcat är en app för att skapa spellistor av podcasts eller med hjälp av sök
 ### Hur har Christian skapat sin app?
 En stor skillnad vi har på våra projekt är att han använder sig av väldigt många, något mindre, kodfiler och klasser. Något som är god praxis, och något som jag i den här kursen hade lite svårt att göra själv, och något som jag bör träna på gällande JavaScript, som inte är mitt modersmål inom programmering. 
 
-Något annat som jag själv inte använde till mitt projekt, men som Christian antagligen fick ganska stor nytta av var ett bibliotek som heter React router. Ett bibliotek som jag nu något i efterhand känner skulle underlätta lite om jag använde det i mitt eget projekt. Detta bibliotek används för att underlätta sidhantering genom att koppla en URL med en React-klass.
+Något annat som jag själv inte använde till mitt projekt, men som Christian antagligen fick ganska stor nytta av, var ett bibliotek som heter React router. Ett bibliotek som jag nu något i efterhand känner skulle underlätta lite om jag använde det i mitt eget projekt. Detta bibliotek används för att underlätta sidhantering genom att koppla en URL med en React-klass.
 Kodurklipp ur Christians kod för att sätta dessa värden blir något i stil med:
 
 ```
@@ -80,3 +80,4 @@ Kodurklipp ur Christians kod för att sätta dessa värden blir något i stil me
 
 JavaScript-variablerna som finns inlagda i handler är sidan som skall renderas, och där det står path så skickas även ett id med som React-klassen kan använda, i det här fallet för att veta vilket podcast-flöde som ska visas när sidan dyker upp. Exempel på hur det fungerar är om URL:en pekar in på "mappen" '/feed' så renderas React-klassen Feed, som innehåller en lista med alla avsnitt av alla dina prenumererade feeds sorterade i datumordning.
 
+En tredje, relativt stor skillnad vi hade på våra projekt var användandet av biblioteket Reflux
