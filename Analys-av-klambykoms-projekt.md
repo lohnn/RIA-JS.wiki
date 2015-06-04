@@ -95,3 +95,24 @@ var actions = Reflux.createActions([
   'reload'
 ]);
 ```
+Där han senare använder sig av dessa aktioner som om de vore helt vanliga funktioner, han kallar till exempel på
+```
+PlayerActions.play(items[0].audio_url, autoplay);
+```
+för att berätta för alla stores som lyssnar att han ska spela upp ljudfilen som har 'items[0].audio_url' som url.
+Han har sedan en store som lyssnar på just detta eventet:
+```
+onPlay: function (url, autoplay) {
+    // Change src if current url is not already playing
+    if (AudioPlayer.src !== url) {
+      AudioPlayer.src = url;
+    }
+
+    // And play unless autoplay is false
+    if (typeof autoplay === 'undefined' || autoplay === true) {
+      AudioPlayer.play();
+    }
+
+    this.trigger(!AudioPlayer.paused);
+},
+```
