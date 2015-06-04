@@ -57,7 +57,7 @@ gulp.task('browserify', function () {
 });
 gulp.task('default', ['browserify', 'copyindex', 'sass']);
 ```
- Att tillägga är dessutom att det är möjligt att göra dessa uppgifter mer eller mindre helt automatiserade genom att skapa en lyssnare. Detta är något jag gjorde i min uppgift. Detta innebär att jag enbart behövde köra min gulp-task en gång vid start av varje kodsession och sedan kände den av när jag sparade mina filer och körde då de uppgifter som var kopplade till den typen av fil. Samt att jag dessutom fick den att ladda om min webbläsare åt mig automatiskt efter detta.
+ Att tillägga är dessutom att det är möjligt att göra dessa uppgifter mer eller mindre helt automatiserade genom att skapa en lyssnare. Detta är något jag gjorde i min uppgift. Detta innebär att jag enbart behövde köra min gulp-task en gång vid start av varje kodsession och sedan kände den av när jag sparade mina filer och körde då, när jag sparade, de uppgifter som var kopplade till den typen av fil. Samt att jag dessutom fick den att ladda om min webbläsare åt mig automatiskt efter detta.
 
 ## Om Podcat
 Podcat är en app för att skapa spellistor av podcasts eller med hjälp av sökfunktionen hitta färdiga podcast-flöden med färdiga flöden med (oftast är det episoder av) podcasts. som man kan prenumerera på och lyssna på. Man kan även lägga in egna flöden i RSS-format in i spelaren om man har en lista som inte redan finns med i hans register. Den har även en flik som heter playlist, som mer fungerar som en uppspelningskö där man kan lägga olika episoder från olika flöden och skapa en egen kö av vad man vill lyssna på.
