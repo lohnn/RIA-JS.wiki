@@ -1,6 +1,6 @@
 ## Kort sammanfattning om projektet
 Jag har gått en RIA-JS-kurs där jag gjorde en kassaapparat.
-Även Christian Nilsson har gått denna och därmed också gjort en RIA-app i JavaScript. Han har lyckats göra en riktigt stilren, modern och snygg podcast-spelare som han kallar Podcat. Vi ska titta närmare på hur appen fungerar och hur han kodat den.
+Även [Christian Nilsson](https://github.com/klambycom/) har gått denna och därmed också gjort en RIA-app i JavaScript. Han har lyckats göra en riktigt stilren, modern och snygg podcast-spelare som han kallar [Podcat](https://github.com/klambycom/Podcat). Vi ska titta närmare på hur appen fungerar och hur han kodat den.
 
 ### Kursen hade som kurskrav att man använde sig av några bibliotek, nämligen:
 
