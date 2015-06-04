@@ -116,3 +116,10 @@ onPlay: function (url, autoplay) {
     this.trigger(!AudioPlayer.paused);
 },
 ```
+Därefter kommer eventet ut till klasserna som i sin tur lyssnar på det eventet:
+```
+mixins: [Reflux.listenTo(PlaylistStore, 'onPlay')],
+onPlay: function (episode, type) {
+    this.changeEpisode(episode, (type !== 'add' && type !== 'remove' && type !== 'move'));
+},
+```
