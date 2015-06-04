@@ -4,7 +4,7 @@ Jag har gått en RIA-JS-kurs där jag gjorde en kassaapparat.
 
 ### Kursen hade som kurskrav att man använde sig av några bibliotek, nämligen:
 
-* [React](https://facebook.github.io/react/) - Det är ett bibliotek gjort av Facebook som ett hjälpmedel att enkelt skapa dynamiska hemsidor med hjälp av JavaScript. Sättet de använder sig av kallar de för virtual DOM, det låter dig skapa komponenter med innehåll som lätt går att uppdatera. För att underlätta arbetet för programmerarna som använder sig av deras bibliotek har de utvecklat ett sätt att mer eller mindre koda HTML-kod som skall ritas ut på skärmen rätt uppochner i JavaScript-filen. Detta kallar de för [JSX](https://facebook.github.io/react/docs/jsx-in-depth.html).
+* [React](https://facebook.github.io/react/) - Det är ett bibliotek gjort av Facebook som ett hjälpmedel att enkelt skapa dynamiska hemsidor med hjälp av JavaScript. Sättet de använder sig av kallar de för [virtual DOM](https://facebook.github.io/react/docs/glossary.html), det låter dig skapa komponenter med innehåll som lätt går att uppdatera. För att underlätta arbetet för programmerarna som använder sig av deras bibliotek har de utvecklat ett sätt att mer eller mindre koda HTML-kod som skall ritas ut på skärmen rätt uppochner i JavaScript-filen. Detta kallar de för [JSX](https://facebook.github.io/react/docs/jsx-in-depth.html).
 I React skapar man React-klasser som sedan kan användas i JSX som om de vore HTML-taggar för att på ett enkelt sätt återanvända dina klasser på flera ställen. Kort exempel kan likna det här:
  ```
 var Feed = React.createClass({
