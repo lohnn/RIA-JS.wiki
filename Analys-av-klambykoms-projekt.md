@@ -123,5 +123,5 @@ onPlay: function (episode, type) {
     this.changeEpisode(episode, (type !== 'add' && type !== 'remove' && type !== 'move'));
 },
 ```
-Reflux är ett system som jag för tillfället inte helt greppar. Jag känner dock att jag nu, efter att noga ha kollat igenom Christians kod, samt läst mycket om det på internet, börjar fatta hur hela systemet fungerar, och även detta hade varit ett bra tillägg till min app.
+Reflux är ett system vars implementering jag för tillfället inte helt greppar. Jag känner dock att jag nu, efter att noga ha kollat igenom Christians kod, samt läst mycket om det på internet, börjar fatta hur hela systemet fungerar, och även detta hade varit ett bra tillägg till min app.
 
